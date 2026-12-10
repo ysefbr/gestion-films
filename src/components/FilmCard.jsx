@@ -1,10 +1,12 @@
 import { Link } from "react-router-dom";
+import FavoriButton from "./FavoriButton";
 
 function FilmCard({ film }) {
   return (
     <article className="film-card">
       <div className="film-card-poster">
         <img src={film.affiche} alt={film.titre} className="poster" />
+        <FavoriButton id={film.id} />
       </div>
 
       <div className="film-card-body">
