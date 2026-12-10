@@ -1,5 +1,20 @@
+import { Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
+import NotFound from "./pages/NotFound";
+
 function App() {
-  return <h1>CinéThèque</h1>;
+  return (
+    <div>
+      <Navbar />
+      <main className="container main">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </main>
+    </div>
+  );
 }
 
 export default App;
