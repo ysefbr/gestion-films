@@ -1,0 +1,85 @@
+/* ---------------------------------------------------------------
+   Pages de gestion des films (ajout, modification, détails)
+   Utilise les variables et les classes de base de index.css
+   (.btn, .btn-primary, .field, .poster, .error).
+   --------------------------------------------------------------- */
+
+/* ------------------------------ Formulaire ------------------------------ */
+
+.film-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  max-width: 600px;
+}
+
+.film-form .btn {
+  align-self: flex-start;
+}
+
+.field-error {
+  margin: 0;
+  color: var(--error);
+  font-size: 0.85rem;
+}
+
+/* ------------------------------ Détails ------------------------------ */
+
+.details {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.details-poster {
+  border-radius: var(--radius);
+}
+
+.details-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.details-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.7rem 1.5rem;
+  margin: 0 0 2rem;
+  padding: 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.details-list dt {
+  color: var(--muted);
+}
+
+.details-list dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.details-actions {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.btn-danger {
+  background: transparent;
+  border-color: var(--error);
+  color: var(--error);
+}
+
+@media (max-width: 760px) {
+  .details {
+    grid-template-columns: 1fr;
+  }
+
+  .details-poster {
+    max-width: 260px;
+  }
+}
