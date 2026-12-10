@@ -382,3 +382,8 @@ a {
   font-weight: 700;
   line-height: 1.4;
 }
+
+.details-title .favori-btn {
+  position: static;
+  flex-shrink: 0;
+}
