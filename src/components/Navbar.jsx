@@ -1,6 +1,9 @@
 import { Link, NavLink } from "react-router-dom";
+import { useFavoris } from "../context/FavorisContext";
 
 function Navbar() {
+  const { favoris } = useFavoris();
+
   return (
     <header className="navbar">
       <div className="container navbar-inner">
@@ -16,7 +19,10 @@ function Navbar() {
             Films
           </NavLink>
           <NavLink to="/films/ajouter">Ajouter</NavLink>
-          <NavLink to="/favoris">Favoris</NavLink>
+          <NavLink to="/favoris">
+            Favoris
+            <span className="badge">{favoris.length}</span>
+          </NavLink>
         </nav>
       </div>
     </header>
