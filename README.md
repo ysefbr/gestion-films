@@ -3,7 +3,7 @@
 Mini-projet React.js · GLSI 2 · Année universitaire 2026–2027
 Enseignante : Syrine Elayeb
 
-**Membres du groupe :** Yousef … (étudiant A) · Rayen Bzeouich (étudiant B)
+**Membres du groupe :** Yousef benrabea (étudiant A) · Rayen Bzeouich (étudiant B)
 
 ## Répartition du travail
 
