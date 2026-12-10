@@ -2,12 +2,15 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { getFilmById } from "../api/filmsApi";
 import { useFilms } from "../context/FilmsContext";
+import { useFavoris } from "../context/FavorisContext";
+import FavoriButton from "../components/FavoriButton";
 import "../styles/films-crud.css";
 
 function FilmDetails() {
   const { id } = useParams();
   const navigate = useNavigate();
   const { removeFilm } = useFilms();
+  const { removeFavori } = useFavoris();
 
   const [film, setFilm] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -25,6 +28,7 @@ function FilmDetails() {
 
     try {
       await removeFilm(film.id);
+      removeFavori(film.id);
       navigate("/films");
     } catch (err) {
       setError(err.message);
@@ -42,6 +46,7 @@ function FilmDetails() {
       <div className="details-info">
         <div className="details-title">
           <h1>{film.titre}</h1>
+          <FavoriButton id={film.id} />
         </div>
 
         <dl className="details-list">
